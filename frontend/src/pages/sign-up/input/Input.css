@@ -1,0 +1,6 @@
+.input-wrapper{
+    height: 50px;
+    width: 100px;
+    justify-content: space-around;
+    display: flex;
+}

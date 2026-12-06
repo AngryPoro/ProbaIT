@@ -20,16 +20,37 @@ export default function SignUpPage(){
 
     const navigate = useNavigate()
 
-    const server = "https://localhost:6969"
-    async function handlessignUp(nume,parola) {
-        const requestBody ={
-            nume: nume,
-            parola: parola
-        }
-        const croiImiDaTigari = await fetch(server + '/user-post', {
-            method: "POST",
-            
-        })
+    const server = "http://localhost:6969"
+
+    async function handlessignUp() {
+    const requestBody = {
+        name: remembername,
+        phone: rememberPhon,
+        email: remembermail,
+        password: rememberpasswd,
+    };
+    console.log("Sending requestBody:", requestBody);
+    try {
+    const response = await fetch(`${server}/user-post`, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(requestBody),
+    });
+    const data = await response.json();
+
+    if (!response.ok) {
+      console.error("Sign up failed:", data.message);
+      return false;
+    }
+
+    console.log("Saved to MongoDB:", data);
+    return true;
+    } catch (error) {
+    console.error("Network error:", error);
+    return false;
+    }
     }
     return(
     <>
@@ -61,9 +82,11 @@ export default function SignUpPage(){
             <button 
             type = "button"
             onClick={async () => {
-                await handlessignUp(remembername,rememberPhon)
+                const ok = await handlessignUp();
+                if (ok){
                 console.log(remembername, ">>>>>", rememberPhon)
                 navigate("/login")
+                }
             }}
             >
             Sign Up

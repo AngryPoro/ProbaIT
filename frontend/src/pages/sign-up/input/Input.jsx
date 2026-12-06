@@ -1,7 +1,7 @@
 import "./input.css"
 export default function InputObraznic(props){
 
-    const {text, image, setThing} = props;
+    const {text, image, setThing, type= "text" } = props;
 
 
     const handleChange = (e) => {

@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+.Navbar{
+    top: 0px;
+    width: 20px;
+    border-radius: 20px;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    position: fixed;
+    bottom: 300px;
+    height: 100px;
+    width: 99%;
+    background-color: rgb(63, 63, 255);
+    border-radius: 20px;
+}
+.title-wrapper {
+  color: white;
+  font-family: Montserrat;
+  text-align: center;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 120%;
+  width: 60%;
+  margin-top: 20px;
+}
+.signup-bg-image1{
+    position: fixed;
+    bottom: 0px;
+    left: 250px;
+    width: 590px;
+    height: 250px;
+    object-fit: cover;
+    z-index: -2;
+    pointer-events: none;
+}
+.signup-bg-image2{
+    position: fixed;
+    top: 140px;
+    left: 250px;
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    z-index: -2;
+    pointer-events: none;
+}
+.signup-bg-image3{
+    position: fixed;
+    bottom: -50px;
+    right: 0px;
+    width: 550px;
+    height: 750px;
+    object-fit: cover;
+    z-index: -2;
+    pointer-events: none;
+}
+.signup-bg-image4{
+    position: fixed;
+    bottom: 15px;
+    right: 20px;
+    width: 1500px;
+    height: 90%;
+    pointer-events: none;
+}
+.signup-bg-image5{
+    position: fixed;
+    bottom: 15px;
+    right: 40%;
+    width: 250px;
+    height: 45px;
+    pointer-events: none;
+}

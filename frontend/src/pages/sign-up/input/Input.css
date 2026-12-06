@@ -1,6 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 .input-wrapper{
     height: 50px;
-    width: 100px;
-    justify-content: space-around;
+    width: 100%;
     display: flex;
+    justify-content: space-around;
+    border-bottom: 2px solid white;
+}
+
+input{
+    height: 30%;
+    width: 80%;
+    border-width:0px;
+    border:none;
+    background: none;
+    color: white;
+    font-family: Montserrat;
+    font-weight: 600;
+    font-style: Bold;
+    font-size: 12px;
+    line-height: 80%;
+    letter-spacing: 0%;
+    vertical-align:bottom;
+}
+
+img{
+    height:fit-content;
+    color: white;
 }
